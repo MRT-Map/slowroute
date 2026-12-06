@@ -12,8 +12,8 @@ importers:
         specifier: 3.53.0-build1
         version: 3.53.0-build1
       gatelogue-types:
-        specifier: 3.1.5
-        version: 3.1.5(@sqlite.org/sqlite-wasm@3.53.0-build1)
+        specifier: 3.1.6
+        version: 3.1.6(@sqlite.org/sqlite-wasm@3.53.0-build1)
       jquery:
         specifier: 4.1.0
         version: 4.1.0
@@ -294,8 +294,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  gatelogue-types@3.1.5:
-    resolution: {integrity: sha512-xSNioHAkXyIbEOKWciHk8sNGVlO4V4FKf9KrPz/xAMrDEWXn0a1jpMBTNzYmOY2XQDcl+hazjCi9eCKJGMzi1Q==}
+  gatelogue-types@3.1.6:
+    resolution: {integrity: sha512-cGjRKVI8ZUnVwv/E/JJ4dheTsCiDPHp6I7OCOzBcjVYRXio5OO2uM5XS9uMAKnaHo3JgURdaTUHXdVZU651DmA==}
     peerDependencies:
       '@sqlite.org/sqlite-wasm': 3.53.0-build1
       better-sqlite3: 13.x
@@ -606,7 +606,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  gatelogue-types@3.1.5(@sqlite.org/sqlite-wasm@3.53.0-build1):
+  gatelogue-types@3.1.6(@sqlite.org/sqlite-wasm@3.53.0-build1):
     optionalDependencies:
       '@sqlite.org/sqlite-wasm': 3.53.0-build1
 
